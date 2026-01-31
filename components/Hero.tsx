@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Zap, Shield, Globe, Menu, Play } from 'lucide-react';
+import { motion } from 'framer-motion';
 import { Link } from 'react-router-dom';
 import EnergySymbol from './EnergySymbol';
 
@@ -43,18 +44,52 @@ const Hero: React.FC = () => {
                     <div className="col-span-1 md:col-span-7 relative z-20 flex flex-col justify-center h-full">
                         <div className="space-y-10">
 
-                            <h1 className="text-6xl md:text-8xl font-display font-medium text-black leading-[0.9] tracking-tight">
-                                Powering <br />
-                                <span className="text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-emerald-400">The Future</span> <br />
-                                of Motion.
+                            <h1 className="text-7xl md:text-9xl font-display font-medium text-black leading-[0.9] tracking-tight">
+                                <motion.span
+                                    className="inline-block"
+                                    animate={{ x: [0, 2, -2, 0], y: [0, -4, 0, 0] }}
+                                    transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+                                >
+                                    Powering
+                                </motion.span> <br />
+                                
+                                <motion.span
+                                    className="inline-block text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-emerald-400"
+                                    animate={{ x: [0, -3, 3, 0], y: [0, 2, -2, 0] }}
+                                    transition={{ duration: 8, repeat: Infinity, ease: "easeInOut", delay: 0.2 }}
+                                >
+                                    The
+                                </motion.span>{" "}
+                                <motion.span
+                                    className="inline-block text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-emerald-400"
+                                    animate={{ x: [0, 2, -3, 0], y: [0, -3, 2, 0] }}
+                                    transition={{ duration: 9, repeat: Infinity, ease: "easeInOut", delay: 0.5 }}
+                                >
+                                    Future
+                                </motion.span> <br />
+                                
+                                <motion.span
+                                    className="inline-block"
+                                    animate={{ x: [0, -2, 2, 0], y: [0, 3, -3, 0] }}
+                                    transition={{ duration: 7.5, repeat: Infinity, ease: "easeInOut", delay: 0.3 }}
+                                >
+                                    of
+                                </motion.span>{" "}
+                                <motion.span
+                                    className="inline-block"
+                                    animate={{ x: [0, 3, -2, 0], y: [0, -2, 3, 0] }}
+                                    transition={{ duration: 8.5, repeat: Infinity, ease: "easeInOut", delay: 0.7 }}
+                                >
+                                    Motion.
+                                </motion.span>
                             </h1>
 
-                            <p className="text-xl md:text-2xl text-black/60 max-w-lg font-light leading-relaxed border-l-2 border-green-500/20 pl-6">
+                            <p className="text-2xl md:text-3xl text-black/60 max-w-xl font-light leading-relaxed border-l-2 border-green-500/20 pl-6">
                                 State-of-the-art EV charging infrastructure designed for efficiency, durability, and seamless user experience.
                             </p>
 
                             <div className="flex flex-col sm:flex-row gap-4 pt-4">
-                                <Link to="/contact" className="px-10 py-5 text-lg bg-black text-white font-bold rounded-full hover:bg-gray-800 transition-all shadow-[0_5px_15px_rgba(0,0,0,0.1)] flex items-center justify-center gap-2">
+                                <Link to="/contact" className="px-12 py-6 text-xl bg-black text-white font-bold rounded-full hover:bg-gray-800 transition-all shadow-[0_5px_15px_rgba(0,0,0,0.1)] flex items-center justify-center gap-2">
                                     Book Demo
                                 </Link>
                             </div>

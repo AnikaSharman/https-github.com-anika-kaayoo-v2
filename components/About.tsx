@@ -51,7 +51,7 @@ const About = () => {
     ];
 
     return (
-        <section ref={containerRef} className="bg-white relative pt-32 pb-0 overflow-hidden">
+        <section ref={containerRef} className="bg-white relative pt-32 pb-32 overflow-hidden">
             {/* Premium Background Elements */}
             <div className="absolute top-0 left-0 w-full h-full bg-[radial-gradient(circle_at_50%_-20%,#f0fdf4_0%,transparent_50%)] pointer-events-none" />
 
@@ -136,18 +136,22 @@ const About = () => {
                                 <img src={features[1].image} alt="UX" className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 opacity-80" />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent" />
 
-                                <div className="absolute inset-0 p-12 flex flex-col z-10">
-                                    <div className="w-14 h-14 rounded-2xl bg-blue-600 flex items-center justify-center text-white mb-8 shadow-lg shadow-blue-900/20">
-                                        <Zap className="w-7 h-7" />
-                                    </div>
-                                    <h3 className="text-3xl text-white font-display font-bold uppercase mb-4">{features[1].title}</h3>
-                                    <p className="text-slate-300 text-lg leading-relaxed flex-1">
-                                        {features[1].description}
-                                    </p>
-                                    <div className="mt-8 flex items-center justify-between">
-                                        <span className="text-xs font-bold uppercase tracking-widest text-slate-400">02 / Seamless UX</span>
-                                        <div className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-slate-900 group-hover:scale-110 transition-all">
-                                            <ArrowRight size={18} />
+                                <div className="absolute bottom-6 left-6 right-6">
+                                    <div className="p-8 bg-white/10 backdrop-blur-xl border border-white/20 rounded-[2rem] shadow-xl">
+                                        <div className="flex items-center gap-4 mb-4">
+                                            <div className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-lg shadow-blue-900/20">
+                                                <Zap className="w-5 h-5" />
+                                            </div>
+                                            <h3 className="text-xl text-white font-display font-bold uppercase">{features[1].title}</h3>
+                                        </div>
+                                        <p className="text-slate-300 text-sm leading-relaxed mb-4">
+                                            {features[1].description}
+                                        </p>
+                                        <div className="flex items-center justify-between border-t border-white/10 pt-4">
+                                            <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">02 / Seamless UX</span>
+                                            <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center text-slate-900 group-hover:scale-110 transition-all">
+                                                <ArrowRight size={14} />
+                                            </div>
                                         </div>
                                     </div>
                                 </div>
@@ -163,22 +167,24 @@ const About = () => {
                             >
                                 <img src={features[2].image} alt="Network" className="w-full h-full object-cover absolute inset-0 opacity-60 mix-blend-overlay transition-transform duration-1000 group-hover:scale-105" />
                                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_100%_0%,#166534_0%,transparent_50%)] opacity-40" />
-                                <div className="absolute inset-0 p-12 flex flex-col z-10">
-                                    <div className="w-14 h-14 rounded-2xl bg-green-600 flex items-center justify-center text-white mb-8">
-                                        <Globe className="w-7 h-7" />
-                                    </div>
-                                    <h3 className="text-3xl text-white font-display font-bold uppercase mb-4">{features[2].title}</h3>
-                                    <p className="text-white/60 text-lg leading-relaxed flex-1">
-                                        {features[2].description}
-                                    </p>
-                                    <div className="mt-8 flex items-center justify-between">
-                                        <div className="flex -space-x-3">
-                                            {[1, 2, 3, 4].map(i => (
-                                                <div key={i} className="w-8 h-8 rounded-full border-2 border-slate-900 bg-slate-800" />
-                                            ))}
-                                            <div className="w-8 h-8 rounded-full border-2 border-slate-900 bg-green-600 flex items-center justify-center text-[10px] text-white font-bold">+2k</div>
+
+                                <div className="absolute bottom-6 left-6 right-6">
+                                    <div className="p-8 bg-white/10 backdrop-blur-xl border border-white/20 rounded-[2rem] shadow-xl">
+                                        <div className="flex items-center gap-4 mb-4">
+                                            <div className="w-10 h-10 rounded-xl bg-green-600 flex items-center justify-center text-white">
+                                                <Globe className="w-5 h-5" />
+                                            </div>
+                                            <h3 className="text-xl text-white font-display font-bold uppercase">{features[2].title}</h3>
                                         </div>
-                                        <span className="text-xs font-bold uppercase tracking-widest text-green-500">Global Connectivity</span>
+                                        <p className="text-white/60 text-sm leading-relaxed mb-4">
+                                            {features[2].description}
+                                        </p>
+                                        <div className="flex -space-x-2">
+                                            {[1, 2, 3, 4].map(i => (
+                                                <div key={i} className="w-6 h-6 rounded-full border border-slate-900 bg-slate-800" />
+                                            ))}
+                                            <div className="w-6 h-6 rounded-full border border-slate-900 bg-green-600 flex items-center justify-center text-[8px] text-white font-bold">+2k</div>
+                                        </div>
                                     </div>
                                 </div>
                             </motion.div>
@@ -188,15 +194,15 @@ const About = () => {
                 </div>
 
                 {/* Bottom Trust Stats - KEPT AT 100% ZOOM */}
-                <div style={{ zoom: '100%' }} className="mt-20 pt-20 border-t border-slate-100 grid grid-cols-2 md:grid-cols-4 gap-12">
+                <div style={{ zoom: '100%' }} className="mt-10 pt-10 border-t border-slate-100 grid grid-cols-2 md:grid-cols-4 gap-12">
                     {[
                         { label: "Energy Delivered", value: "12.5M", sub: "kWh" },
                         { label: "Uptime Reliability", value: "99.9", sub: "%" },
                         { label: "Global Partners", value: "200", sub: "+" },
                         { label: "Standards Compliant", value: "EU", sub: "ISO" }
                     ].map((stat, i) => (
-                        <div key={i}>
-                            <div className="text-4xl font-display font-bold text-slate-900">
+                        <div key={i} className="text-center">
+                            <div className="text-4xl font-display font-bold text-slate-900 justify-center flex">
                                 {stat.value}<span className="text-green-600 text-xl ml-1">{stat.sub}</span>
                             </div>
                             <div className="text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400 mt-2">{stat.label}</div>
@@ -204,8 +210,8 @@ const About = () => {
                     ))}
                 </div>
 
-            </div>
-        </section>
+            </div >
+        </section >
     );
 };
 

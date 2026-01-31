@@ -122,12 +122,12 @@ const EnergySymbol: React.FC = () => {
                             <SharpBolt />
 
                             <Sparkles
-                                count={80}
-                                scale={6}
-                                size={4}
-                                speed={0.6}
-                                opacity={0.8}
-                                color="#4ade80"
+                                count={250}
+                                scale={20}
+                                size={5}
+                                speed={0.05}
+                                opacity={0.9}
+                                color="#22c55e"
                             />
                         </Float>
                     </PresentationControls>

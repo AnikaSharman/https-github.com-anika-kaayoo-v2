@@ -8,6 +8,8 @@ import PartnersPage from './src/pages/PartnersPage';
 import FAQPage from './src/pages/FAQPage';
 import AboutPage from './src/pages/AboutPage';
 import ContactPage from './src/pages/ContactPage';
+import CareersPage from './src/pages/CareersPage';
+import UniversalMapPage from './src/pages/UniversalMapPage';
 
 const ConditionalLayout = ({ children }: { children: React.ReactNode }) => {
   const location = useLocation();
@@ -42,7 +44,8 @@ const App = () => {
             <Route path="/solutions" element={<SolutionsPage />} />
             <Route path="/partners" element={<PartnersPage />} />
             <Route path="/about" element={<AboutPage />} />
-            <Route path="/faq" element={<FAQPage />} />
+            <Route path="/careers" element={<CareersPage />} />
+            <Route path="/solutions/universal-map" element={<UniversalMapPage />} />
             <Route path="/contact" element={<ContactPage />} />
           </Routes>
         </ConditionalLayout>

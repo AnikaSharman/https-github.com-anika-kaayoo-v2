@@ -7,12 +7,8 @@ export default defineConfig(({ mode }) => {
   return {
     base: '/kaayoo/',
     server: {
-      port: 5173,
-      strictPort: true,
-      host: '0.0.0.0',
-      proxy: {
-        '/api': 'http://localhost:3001'
-      }
+      host: true, // Listen on all network interfaces
+      // port: 5173, // Let Vite auto-assign port to avoid conflicts
     },
     plugins: [react()],
     define: {

@@ -88,7 +88,7 @@ const Partners = () => {
                         </h2>
                         <p className="text-lg md:text-xl text-slate-700 font-normal leading-relaxed mb-10 max-w-4xl mx-auto">
                             We are specialising in EV Charging Solutions and are always looking for innovative and mutually beneficial partnerships.
-                            Partnering with Kaayoo opens the door to unparalleled success.
+                            Partnering with us means gaining access to innovative solutions, supply stability, predictable quality, and unique expertise.
                         </p>
                         <div className="flex flex-wrap justify-center gap-6 text-sm font-bold text-slate-900 uppercase tracking-widest">
                             <span className="flex items-center gap-2"><div className="w-2 h-2 rounded-full bg-green-500"></div> Be Flexible to Choose</span>

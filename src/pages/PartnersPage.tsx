@@ -1,10 +1,12 @@
 import React from 'react';
-import Partners from '../../components/Partners';
+import PartnersRedesign from '../../components/PartnersRedesign';
+import BackButton from '../../components/BackButton';
 
 const PartnersPage = () => {
     return (
         <div className="pt-24" style={{ zoom: '78%' }}>
-            <Partners />
+            <BackButton />
+            <PartnersRedesign />
         </div>
     );
 };

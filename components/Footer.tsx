@@ -7,6 +7,14 @@ import { motion } from 'framer-motion';
 const Footer = () => {
     return (
         <footer className="w-full bg-slate-950 relative overflow-hidden pt-24 pb-12 font-sans selection:bg-green-500/30">
+            {/* FORCE CLIP WATERMARK */}
+            <div className="absolute inset-0 overflow-hidden pointer-events-none">
+                <div className="absolute bottom-[-5vw] left-1/2 -translate-x-1/2 w-[120vw] text-center select-none">
+                    <h1 className="text-[25vw] font-display font-bold text-white/[0.02] leading-none tracking-tighter" style={{ WebkitTextStroke: '2px rgba(255,255,255,0.02)' }}>
+                        KAAYOO
+                    </h1>
+                </div>
+            </div>
 
             {/* 1. Ambient 'Northern Lights' Background - Living Gradient Mesh */}
             <div className="absolute inset-0 pointer-events-none">
@@ -132,12 +140,7 @@ const Footer = () => {
                 </div>
             </div>
 
-            {/* MASSIVE AMBIENT WATERMARK */}
-            <div className="absolute bottom-[-4vw] left-1/2 -translate-x-1/2 w-full text-center pointer-events-none select-none overflow-hidden">
-                <h1 className="text-[25vw] font-display font-bold text-white/[0.02] leading-none tracking-tighter" style={{ WebkitTextStroke: '2px rgba(255,255,255,0.02)' }}>
-                    KAAYOO
-                </h1>
-            </div>
+
 
         </footer>
     );

@@ -3,6 +3,7 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-route
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Home from './src/pages/Home';
+import TechnologyPage from './src/pages/TechnologyPage';
 import SolutionsPage from './src/pages/SolutionsPage';
 import PartnersPage from './src/pages/PartnersPage';
 import FAQPage from './src/pages/FAQPage';
@@ -41,12 +42,14 @@ const App = () => {
         <ConditionalLayout>
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/technology" element={<TechnologyPage />} />
             <Route path="/solutions" element={<SolutionsPage />} />
             <Route path="/partners" element={<PartnersPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/careers" element={<CareersPage />} />
             <Route path="/solutions/universal-map" element={<UniversalMapPage />} />
             <Route path="/contact" element={<ContactPage />} />
+            <Route path="/faq" element={<FAQPage />} />
           </Routes>
         </ConditionalLayout>
       </div>

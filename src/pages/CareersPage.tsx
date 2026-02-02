@@ -3,10 +3,12 @@ import { motion } from 'framer-motion';
 import { Briefcase, Globe, Heart, Sparkles } from 'lucide-react';
 import { assets } from '../constants';
 import PremiumCard from '../../components/PremiumCard';
+import BackButton from '../../components/BackButton';
 
 const CareersPage = () => {
     return (
-        <div className="bg-white min-h-screen">
+        <div className="bg-white min-h-screen relative">
+            <BackButton className="!top-28" /> {/* Adjust position for this specific layout if needed */}
             {/* Hero Section */}
             <section className="relative pt-32 pb-20 overflow-hidden">
                 <div className="container mx-auto px-6 relative z-10 text-center">

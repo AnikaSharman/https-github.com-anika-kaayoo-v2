@@ -10,7 +10,7 @@ export const assets = {
         roaming: `${BASE_URL}images/solutions-v2-roaming.png`,
         map: `${BASE_URL}images/solutions-v2-map.png`,
         app: `${BASE_URL}images/solutions-v2-app.png`,
-        whitelabel: `${BASE_URL}images/solutions-v2-whitelabel.png`,
+        whitelabel: `${BASE_URL}images/solutions-v2-whitelabel-v2.png`,
         hardware: `${BASE_URL}images/solutions-v2-hardware.png`,
         smartManagement: `${BASE_URL}images/smart-management.png`,
         hardwareV2: `${BASE_URL}images/hardware-v2.png`,
@@ -18,6 +18,12 @@ export const assets = {
         transactionsV2: `${BASE_URL}images/transactions-v2.png`,
         parkingV2: `${BASE_URL}images/parking-v2.jpg`,
         services: `${BASE_URL}images/services.png`,
+        // Detailed Tech Assets
+        techHero: `${BASE_URL}images/hero_tech_detailed.svg`,
+        techHeroV3: `${BASE_URL}images/tech-hero-v3.png`,
+        scmsDetailed: `${BASE_URL}images/scms_dashboard_detailed.svg`,
+        mobileAppDetailed: `${BASE_URL}images/mobile_app_detailed.svg`,
+        roamingDetailed: `${BASE_URL}images/roaming_network_detailed.svg`,
     },
     product: {
         macroFront: `${BASE_URL}macro-front.png`,

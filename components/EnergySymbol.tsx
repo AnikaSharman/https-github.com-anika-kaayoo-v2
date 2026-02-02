@@ -86,7 +86,7 @@ const SharpBolt = () => {
 
 const EnergySymbol: React.FC = () => {
     return (
-        <div className="w-full h-full min-h-[600px] relative z-20 fade-in-scale">
+        <div className="w-full h-full min-h-[400px] md:min-h-[600px] relative z-20 fade-in-scale flex items-center justify-center">
             {/* 
                Aggressive Optimization:
                1. REMOVED <Environment /> (Network bottleneck). Replaced with local lights.

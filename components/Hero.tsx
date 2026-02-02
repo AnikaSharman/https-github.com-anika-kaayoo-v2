@@ -11,12 +11,12 @@ const Hero: React.FC = () => {
         <section className="relative w-full min-h-screen bg-white flex items-center justify-center overflow-hidden">
 
             {/* Main Glass Container - True Borderless (No Ring/Shadow) */}
-            <div className="w-full h-[90vh] min-h-[800px] flex flex-col relative z-10 bg-white/60 backdrop-blur-3xl overflow-hidden">
+            <div className="w-full min-h-[90vh] h-auto flex flex-col relative z-10 bg-white/60 backdrop-blur-3xl overflow-hidden">
 
                 {/* Integrated Minimal Navbar */}
                 <header className="relative z-20 flex items-center justify-between px-8 py-6 md:px-24 md:py-8">
                     <div className="flex items-center">
-                        <img src={assets.logo} alt="Kaayoo Logo" className="h-10 md:h-12 w-auto object-contain" />
+                        <img src={assets.logo} alt="Kaayoo Logo" className="h-16 md:h-20 w-auto object-contain" />
                     </div>
 
                     <nav className="hidden md:flex items-center gap-8">
@@ -52,7 +52,7 @@ const Hero: React.FC = () => {
                                 >
                                     Powering
                                 </motion.span> <br />
-                                
+
                                 <motion.span
                                     className="inline-block text-transparent bg-clip-text bg-gradient-to-r from-green-500 to-emerald-400"
                                     animate={{ x: [0, -3, 3, 0], y: [0, 2, -2, 0] }}
@@ -67,7 +67,7 @@ const Hero: React.FC = () => {
                                 >
                                     Future
                                 </motion.span> <br />
-                                
+
                                 <motion.span
                                     className="inline-block"
                                     animate={{ x: [0, -2, 2, 0], y: [0, 3, -3, 0] }}
